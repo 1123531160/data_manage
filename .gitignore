@@ -1,0 +1,15 @@
+# 编译产物
+app
+*.exe
+*.out
+
+# 日志
+*.log
+
+# 本地配置（可选）
+/deploy/config.yaml  # 如果包含敏感信息，建议忽略；否则可提交
+
+# IDE
+.vscode/
+*.swp
+.DS_Store
